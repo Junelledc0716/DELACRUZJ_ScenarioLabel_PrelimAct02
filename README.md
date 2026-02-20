@@ -23,10 +23,15 @@ Display structured and color-coded console output for clarity.
 ## Features:
 
 ✔ Class hierarchy for energy sources with shared base class
+
 ✔ Private fields with validation for safe data handling
+
 ✔ Overridden and overloaded report methods for flexibility
+
 ✔ Exception handling for invalid input (negative values)
+
 ✔ Color-coded console output (cyan for properties, yellow for values)
+
 ✔ Clean and structured reporting for each energy source
 
 ## Core Programming Concepts Used:
@@ -81,7 +86,11 @@ DETAILED SOLAR PANEL REPORT
 
 DETAILED WIND TURBINE REPORT
 
+
 Author: Junelle F. Dela Cruz
+
 Course: BSIT 3.2
+
 Instructor: Ms. Justin Louise Neypes
+
 Date Submitted: Feb 20, 2026
